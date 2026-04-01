@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/6d4b2001-7121-4fb0-aba0-c8dda73c2473>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2b6ef071-1b5b-414a-9b8b-2c7a572651d6
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2b6ef071-1b5b-414a-9b8b-2c7a572651d6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7e9fb405-7da6-43e5-8548-2851b9138053
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7e9fb405-7da6-43e5-8548-2851b9138053>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: b9e7e404-c217-460d-8f24-89e335347340
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    hintBackground: false
+    hintText: false
+    tutorialDelay: false
+    tutorialInterval: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - hintText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      hintBackground: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      tutorialDelay: !<float> 2.000000
+      tutorialInterval: !<float> 5.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Component.Text hintText {"hint":"The single Text component used for ALL hints in the experience"}'
+    - '// @input SceneObject hintBackground {"hint":"Optional background panel shown with hints"}'
+    - '// @input float tutorialDelay = 2 {"hint":"Seconds to wait after selection completes before starting dot pool tutorial"}'
+    - '// @input float tutorialInterval = 5 {"hint":"Seconds each dot pool tutorial step is shown"}'
